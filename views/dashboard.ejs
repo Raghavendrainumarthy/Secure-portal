@@ -1,0 +1,62 @@
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Overview</h2>
+        <button class="btn btn-outline">Download Report</button>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem;">
+        <div style="padding: 1rem; background: #f8fafc; border-radius: 0.5rem; border: 1px solid #e2e8f0;">
+            <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 0.5rem;">Total Users</div>
+            <div style="font-size: 1.5rem; font-weight: 700;">12,345</div>
+            <div style="color: var(--success); font-size: 0.875rem;">+12% from last month</div>
+        </div>
+        <div style="padding: 1rem; background: #f8fafc; border-radius: 0.5rem; border: 1px solid #e2e8f0;">
+            <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 0.5rem;">Active Sessions</div>
+            <div style="font-size: 1.5rem; font-weight: 700;">842</div>
+            <div style="color: var(--success); font-size: 0.875rem;">+5% from last week</div>
+        </div>
+        <div style="padding: 1rem; background: #f8fafc; border-radius: 0.5rem; border: 1px solid #e2e8f0;">
+            <div style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 0.5rem;">Security Alerts</div>
+            <div style="font-size: 1.5rem; font-weight: 700; color: var(--danger);">3</div>
+            <div style="color: var(--danger); font-size: 0.875rem;">Action required</div>
+        </div>
+    </div>
+
+    <h3 style="font-size: 1rem; margin-bottom: 1rem;">Recent System Events</h3>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Event ID</th>
+                    <th>Type</th>
+                    <th>Source</th>
+                    <th>Status</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#EVT-9921</td>
+                    <td>Login Attempt</td>
+                    <td>192.168.1.105</td>
+                    <td><span class="badge badge-success">Success</span></td>
+                    <td>2 mins ago</td>
+                </tr>
+                <tr>
+                    <td>#EVT-9920</td>
+                    <td>File Access</td>
+                    <td>System_Worker</td>
+                    <td><span class="badge badge-success">Authorized</span></td>
+                    <td>15 mins ago</td>
+                </tr>
+                <tr>
+                    <td>#EVT-9919</td>
+                    <td>Failed Login</td>
+                    <td>45.33.22.11</td>
+                    <td><span class="badge badge-danger">Blocked</span></td>
+                    <td>1 hour ago</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

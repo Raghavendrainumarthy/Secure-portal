@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | MySecurePortal</title>
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="login-page">
+    <div class="card login-card">
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <h1 style="color: var(--primary); margin: 0; font-size: 1.75rem;">MySecurePortal</h1>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">Sign in to your secure dashboard</p>
+        </div>
+
+        <form action="/login" method="POST">
+            <div style="margin-bottom: 1rem;">
+                <label class="form-label">Username</label>
+                <input type="text" name="username" class="form-input" placeholder="admin" required>
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+                <label class="form-label">Password</label>
+                <input type="password" name="password" class="form-input" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.75rem;">Sign In</button>
+        </form>
+
+        <div style="text-align: center; margin-top: 1.5rem; font-size: 0.875rem; color: var(--text-muted);">
+            Forgot password? <a href="#" style="color: var(--primary);">Reset here</a>
+        </div>
+    </div>
+</body>
+
+</html>

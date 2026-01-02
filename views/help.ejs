@@ -1,0 +1,35 @@
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Help Center</h2>
+        <div class="search-bar" style="width: 250px;">
+            <form action="/help" method="GET">
+                <input type="text" name="q" class="search-input" placeholder="Search articles...">
+            </form>
+        </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;">
+        <div style="padding: 1.5rem; border: 1px solid var(--border); border-radius: 0.5rem;">
+            <h3 style="margin-top: 0;">Getting Started</h3>
+            <p style="color: var(--text-muted);">Learn the basics of MySecurePortal.</p>
+            <a href="#" style="color: var(--primary); text-decoration: none;">Read more →</a>
+        </div>
+        <div style="padding: 1.5rem; border: 1px solid var(--border); border-radius: 0.5rem;">
+            <h3 style="margin-top: 0;">API Documentation</h3>
+            <p style="color: var(--text-muted);">Integrate with our powerful API.</p>
+            <a href="#" style="color: var(--primary; text-decoration: none;">Read more →</a>
+        </div>
+    </div>
+
+    <div style="margin-top: 2rem; padding: 1rem; background: #f0f9ff; border-radius: 0.5rem;">
+        <h4>Need more help?</h4>
+        <p>Contact us at <a href="mailto:support@mysecureportal.com">support@mysecureportal.com</a></p>
+
+        <!-- VULNERABLE: Host Header Injection often targets absolute links like this -->
+        <p style="font-size: 0.875rem; color: var(--text-muted);">
+            Asset CDN: <a href="<%= host %>/assets/help-lib.js">
+                <%= host %>/assets/help-lib.js
+            </a>
+        </p>
+    </div>
+</div>

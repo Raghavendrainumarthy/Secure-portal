@@ -1,0 +1,63 @@
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Security Activity Log</h2>
+        <div style="display: flex; gap: 0.5rem;">
+            <button class="btn btn-outline">Filter</button>
+            <button class="btn btn-primary">Export CSV</button>
+        </div>
+    </div>
+
+    <div class="alert"
+        style="background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; padding: 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem;">
+        <strong>Confidential:</strong> This log contains sensitive IP addresses and user session data. Do not share
+        externally.
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>User</th>
+                    <th>Action</th>
+                    <th>IP Address</th>
+                    <th>Location</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-12-02 10:42:11</td>
+                    <td><strong>
+                            <%= user %>
+                        </strong></td>
+                    <td>Accessed /account/settings</td>
+                    <td>10.0.0.5</td>
+                    <td>New York, US</td>
+                </tr>
+                <tr>
+                    <td>2025-12-02 09:15:00</td>
+                    <td>admin</td>
+                    <td>System Update</td>
+                    <td>192.168.1.1</td>
+                    <td>Localhost</td>
+                </tr>
+                <tr>
+                    <td>2025-12-01 23:55:12</td>
+                    <td>support_agent</td>
+                    <td>Viewed Ticket #442</td>
+                    <td>172.16.0.22</td>
+                    <td>London, UK</td>
+                </tr>
+                <tr>
+                    <td>2025-12-01 14:20:33</td>
+                    <td><strong>
+                            <%= user %>
+                        </strong></td>
+                    <td>Password Change</td>
+                    <td>10.0.0.5</td>
+                    <td>New York, US</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

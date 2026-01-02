@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= title %> | MySecurePortal
+    </title>
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <a href="/dashboard" class="brand">
+            MySecure<span>Portal</span>
+        </a>
+
+        <nav class="nav-menu">
+            <a href="/dashboard" class="nav-item <%= path === '/dashboard' ? 'active' : '' %>">
+                <span class="nav-icon">📊</span> Dashboard
+            </a>
+            <a href="/account/activity" class="nav-item <%= path === '/account/activity' ? 'active' : '' %>">
+                <span class="nav-icon">🛡️</span> Activity Log
+            </a>
+            <a href="/messages" class="nav-item <%= path === '/messages' ? 'active' : '' %>">
+                <span class="nav-icon">💬</span> Messages
+            </a>
+            <a href="/settings" class="nav-item <%= path === '/settings' ? 'active' : '' %>">
+                <span class="nav-icon">⚙️</span> Settings
+            </a>
+        </nav>
+
+        <div class="user-profile">
+            <div class="avatar">
+                <%= user.charAt(0).toUpperCase() %>
+            </div>
+            <div class="user-info">
+                <div class="user-name">
+                    <%= user %>
+                </div>
+                <div class="user-role">Administrator</div>
+            </div>
+            <a href="/logout" style="color: #94a3b8; text-decoration: none;">↪️</a>
+        </div>
+
+        <!-- Demo Utility -->
+        <div style="padding: 1rem; border-top: 1px solid #334155; text-align: center;">
+            <a href="/reset-cache"
+                style="color: #fca5a5; font-size: 0.75rem; text-decoration: none; border: 1px solid #fca5a5; padding: 0.25rem 0.5rem; border-radius: 4px;">
+                🔄 Reset Cache (Demo)
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Header -->
+        <header class="top-header">
+            <div class="page-title">
+                <%= title %>
+            </div>
+
+            <!-- VULNERABLE SEARCH BAR (WCP Target) -->
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <form action="/search" method="GET">
+                    <input type="text" name="q" class="search-input" placeholder="Search transactions, logs..."
+                        value="<%= typeof query !== 'undefined' ? query : '' %>">
+                </form>
+            </div>
+        </header>
+
+        <!-- Page Content Injection -->
+        <div class="page-container">
+            <%- body %>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Search Results</h2>
+    </div>
+
+    <% if (query) { %>
+        <div style="margin-bottom: 2rem;">
+            <!-- VULNERABLE: Reflected XSS -->
+            <p style="font-size: 1.125rem;">
+                Showing results for: <strong><%- query %></strong>
+            </p>
+        </div>
+
+        <div style="text-align: center; padding: 3rem; color: var(--text-muted);">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">🔍</div>
+            <h3>No exact matches found</h3>
+            <p>Try adjusting your search terms or filters.</p>
+        </div>
+        <% } else { %>
+            <div style="text-align: center; padding: 3rem; color: var(--text-muted);">
+                <p>Enter a keyword above to search.</p>
+            </div>
+            <% } %>
+</div>

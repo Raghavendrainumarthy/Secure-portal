@@ -1,0 +1,52 @@
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Billing & Invoices</h2>
+        <button class="btn btn-primary">Add Payment Method</button>
+    </div>
+
+    <div class="alert"
+        style="background: #fff1f2; border: 1px solid #fecdd3; color: #9f1239; padding: 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem;">
+        <strong>Confidential:</strong> This page contains your credit card details.
+    </div>
+
+    <div class="card" style="background: #1e293b; color: white; max-width: 400px; margin-bottom: 2rem;">
+        <div style="font-size: 0.875rem; color: #94a3b8; margin-bottom: 1rem;">Current Payment Method</div>
+        <div style="font-size: 1.5rem; letter-spacing: 2px; margin-bottom: 1rem;">•••• •••• •••• 4242</div>
+        <div style="display: flex; justify-content: space-between;">
+            <div>
+                <div style="font-size: 0.75rem; color: #94a3b8;">Card Holder</div>
+                <div>
+                    <%= user.toUpperCase() %>
+                </div>
+            </div>
+            <div>
+                <div style="font-size: 0.75rem; color: #94a3b8;">Expires</div>
+                <div>12/28</div>
+            </div>
+        </div>
+    </div>
+
+    <h3>Invoice History</h3>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Invoice ID</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#INV-2025-001</td>
+                    <td>Dec 01, 2025</td>
+                    <td>$49.00</td>
+                    <td><span class="badge badge-success">Paid</span></td>
+                    <td><a href="#" style="color: var(--primary);">Download PDF</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

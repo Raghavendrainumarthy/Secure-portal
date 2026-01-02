@@ -1,0 +1,47 @@
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Account Settings</h2>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 2rem;">
+        <!-- Profile Picture -->
+        <div>
+            <div
+                style="width: 120px; height: 120px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; font-weight: 700; margin-bottom: 1rem;">
+                <%= user.charAt(0).toUpperCase() %>
+            </div>
+            <button class="btn btn-outline" style="width: 120px;">Change Photo</button>
+        </div>
+
+        <!-- Forms -->
+        <div>
+            <form style="margin-bottom: 2rem;">
+                <h3 style="font-size: 1rem; margin-bottom: 1rem;">Personal Information</h3>
+                <div style="margin-bottom: 1rem;">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" value="Admin User">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-input" value="admin@mysecureportal.com">
+                </div>
+                <button type="button" class="btn btn-primary">Save Changes</button>
+            </form>
+
+            <hr style="border: 0; border-top: 1px solid var(--border); margin: 2rem 0;">
+
+            <form>
+                <h3 style="font-size: 1rem; margin-bottom: 1rem;">Security</h3>
+                <div style="margin-bottom: 1rem;">
+                    <label class="form-label">Current Password</label>
+                    <input type="password" class="form-input">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label class="form-label">New Password</label>
+                    <input type="password" class="form-input">
+                </div>
+                <button type="button" class="btn btn-outline">Update Password</button>
+            </form>
+        </div>
+    </div>
+</div>

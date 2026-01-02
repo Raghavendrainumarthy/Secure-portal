@@ -1,0 +1,20 @@
+{
+  "name": "mysecureportal-v2",
+  "version": "2.0.0",
+  "description": "Professional SaaS Demo for WCD/WCP",
+  "main": "server_vulnerable.js",
+  "scripts": {
+    "start": "node server_vulnerable.js",
+    "secure": "node server_secure.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "escape-html": "^1.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
